@@ -2,7 +2,7 @@
 |------------|---------------|
 |  /polls  |  Peligon.Polls.view  |
 |  /polls create [Title] [Description]  |  Peligon.Polls.create  |
-|  example: /polls create Word1_Word2 This is the description  |  |
+|  ____example: ____/polls create Word1_Word2 This is the description  |  |
 |  Poll  |  Peligon.Polls.view  |
 |  Poll  |  Peligon.Polls.view  |
 |  Poll  |  Peligon.Polls.view  |
