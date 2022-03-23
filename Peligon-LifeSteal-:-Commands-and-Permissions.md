@@ -7,4 +7,5 @@
 | /lifesteal add [player] [amount] | |
 | /lifesteal remove [player] [amount] | |
 | /lifesteal reset [player] | |
-| /lives (player) | N/A |
+| /lives | N/A |
+| /lives [player] | Peligon.LifeSteal.View.Other |
