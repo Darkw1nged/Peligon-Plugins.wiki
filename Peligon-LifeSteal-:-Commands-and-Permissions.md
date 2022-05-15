@@ -1,6 +1,6 @@
 |  Commands  |  Permissions  |
 |------------|---------------|
-| Global permission | Peligon.Economy.* |
+| **Global permission | Peligon.Economy.* |
 | /pellives| Peligon.LifeSteal.Reload |
 | /lifesteal view [player] | Peligon.LifeSteal.Modify |
 | /lifesteal set [player] [amount] | |
@@ -12,5 +12,5 @@
 | /bounty view [player] | Peligon.LifeSteal.Bounties |
 | /bounty set [player] [amount] | Peligon.LifeSteal.Bounties |
 | /combattag | Peligon.LifeSteal.CombatTag |
-| Keep Inventory |  Peligon.LifeSteal.Keep.Inventory |
-| Keep Experience | Peligon.LifeSteal.Keep.Experience |
+| **Keep Inventory |  Peligon.LifeSteal.Keep.Inventory |
+| **Keep Experience | Peligon.LifeSteal.Keep.Experience |
