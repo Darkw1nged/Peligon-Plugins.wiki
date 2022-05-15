@@ -9,3 +9,8 @@
 | /lifesteal reset [player] | |
 | /lives | N/A |
 | /lives [player] | Peligon.LifeSteal.View.Other |
+| /bounty view [player] | Peligon.LifeSteal.Bounties |
+| /bounty set [player] [amount] | Peligon.LifeSteal.Bounties |
+| /combattag | Peligon.LifeSteal.CombatTag |
+| Keep Inventory |  Peligon.LifeSteal.Keep.Inventory |
+| Keep Experience | Peligon.LifeSteal.Keep.Experience |
