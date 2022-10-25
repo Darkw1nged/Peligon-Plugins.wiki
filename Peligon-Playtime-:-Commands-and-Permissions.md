@@ -1,11 +1,15 @@
 |  Commands  |  Permissions  |
 |------------|---------------|
-| Global permission |  Peligon.PlayTime.* |
-| /pelplaytime | Peligon.PlayTime.Reload |
-| /playtime | Peligon.PlayTime.View |
-| /playtime [player] | Peligon.PlayTime.View.Other |
-| /playtime reset [player/*] | Peligon.PlayTime.Reset |
-| /playtime hide | Peligon.PlayTime.Hide |
-| /playtime pause | Peligon.PlayTime.Pause |
-| /playtime unpause | Peligon.PlayTime.Unpause |
-| /playtimetop | Peligon.PlayTime.Top |
+| *Global Permission | Peligon.Playtime.* |
+| /peligon | Peligon.Plugins |
+| /peligonplaytime | Peligon.Playtime.Reload |
+| /playtime | N/A |
+| /playtime [player] | Peligon.Playtime.View |
+| /playtime reset | Peligon.Playtime.Reset |
+| /playtime reset [player] | Peligon.Playtime.Reset.Other |
+| /playtime hide | Peligon.Playtime.Hide |
+| /playtime pause | Peligon.Playtime.Pause |
+| /playtime pause [player] | Peligon.Playtime.Pause.Other |
+| /playtime unpause | Peligon.Playtime.Unpause |
+| /playtime pause [player] | Peligon.Playtime.Pause.Other |
+| /playtimetop | Peligon.Playtime.Top |
