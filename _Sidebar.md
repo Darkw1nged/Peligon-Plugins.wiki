@@ -2,7 +2,6 @@
 * [What is the Peligon Project?][Peligon-Plugins-in-a-nutshell]
 * [How to install our plugins][Installing-our-plugins]
 * [Help is expand the Wiki!][Expanding-the-Wiki]
-* [Help us translate Peligon Project!][Translating-Peligon-Plugins]
 
 # Our Plugins
 * [Authentication][Peligon-Authentication]
@@ -19,7 +18,6 @@
 [Peligon-Plugins-in-a-nutshell]: https://github.com/Darkw1nged/Peligon-Plugins/wiki/Peligon-Plugins-in-a-nutshell
 [Installing-our-plugins]: https://github.com/Darkw1nged/Peligon-Plugins/wiki/Installing-our-plugins
 [Expanding-the-Wiki]: https://github.com/Darkw1nged/Peligon-Plugins/wiki/Expanding-the-Wiki
-[Translating-Peligon-Plugins]: https://github.com/Darkw1nged/Peligon-Plugins/wiki/Translating-Peligon-Plugins
 [Peligon-Authentication]: https://github.com/Darkw1nged/Peligon-Plugins/wiki/Peligon-Authentication
 [Peligon-Core]: https://github.com/Darkw1nged/Peligon-Plugins/wiki/Peligon-Core
 [Peligon-Economy]: https://github.com/Darkw1nged/Peligon-Plugins/wiki/Peligon-Economy
